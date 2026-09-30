@@ -1,7 +1,5 @@
 # Diagramas
 
-Vistas arquitectónicas (modelo 4+1) y modelo de datos. Fuentes editables en PlantUML en [`deliverables/sprint-2/diagramas/`](https://github.com/Jenifrutica/ritech-marketplace/tree/main/deliverables/sprint-2/diagramas).
-
 ## Vista de contexto
 
 Muestra el sistema como una caja única y los actores que interactúan con él. Por el lado de negocio están el comprador de la UE, el vendedor y el propietario de finca; por el lado de operación, el administrador del sistema, el administrador técnico y el transportador. Como sistemas externos aparecen el laboratorio de café (parámetros de calidad), la pasarela/fiducia que custodia el dinero bloqueado (simulada en la primera entrega) y la DIAN/autoridades aduaneras para los documentos de exportación.
