@@ -1,6 +1,8 @@
 ### RiTech Marketplace
 
 - [Inicio](Home)
+- [Requisitos](Requisitos)
+- [Arquitectura](Arquitectura)
 - [Product Backlog (Jira LIT)](Product-Backlog-Jira-LIT)
 - [Sprints y metodología ágil](Sprints-y-metodologia-agil)
 - [Diagramas](Diagramas)
