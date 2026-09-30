@@ -1,11 +1,6 @@
 # Product Backlog (Jira LIT)
 
-## Product Backlog: Proyecto Jira LIT (Las instancias Team)
-
-> 📌 **Importante**: 
-> **Limpieza pendiente:** los issues antiguos (LIT-20 a LIT-56) están etiquetados con `a-eliminar`. Para borrarlos: Filtros → Búsqueda avanzada con JQL `project = LIT AND labels = a-eliminar` → seleccionar todos → ⋯ → Bulk change → Delete. Los issues nuevos (LIT-57 a LIT-87) NO tienen esa etiqueta y quedan vigentes.
-
-### Épicas (módulos)
+## Épicas (módulos)
 
 | Épica | Módulo | Sprint |
 | --- | --- | --- |
@@ -17,8 +12,7 @@
 | LIT-62 | M6: Logística (tracker) | Sprint 5 |
 | LIT-63 | M7: Administración | Sprint 6 |
 
-
-### Historias de usuario
+## Historias de usuario
 
 | Key | Historia | Épica | Sprint |
 | --- | --- | --- | --- |
@@ -47,4 +41,4 @@
 | LIT-86 | Despliegue de la plataforma en AWS | LIT-63 | 6 |
 | LIT-87 | Requisitos no funcionales de la plataforma | LIT-63 | 6 |
 
-Cada historia está etiquetada en Jira con su sprint (`sprint-1` … `sprint-6`) para filtrar el backlog por iteración.
+Cada historia está etiquetada en Jira con su sprint (`sprint-1` … `sprint-6`) y creada como Issue en el repositorio.
