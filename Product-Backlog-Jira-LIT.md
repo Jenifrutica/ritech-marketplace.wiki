@@ -42,3 +42,20 @@
 | LIT-87 | Requisitos no funcionales de la plataforma | LIT-63 | 6 |
 
 Cada historia está etiquetada en Jira con su sprint (`sprint-1` … `sprint-6`) y creada como Issue en el repositorio.
+
+## Backlog trabajado en septiembre y responsables
+
+Septiembre cubre el cierre del Sprint 1 y el desarrollo del Sprint 2.
+
+| Sprint | Item | Historia | Responsable |
+| --- | --- | --- | --- |
+| Sprint 1 | LIT-64 | Registro y login de usuarios por rol | Jenifer Daniela Urbano |
+| Sprint 1 | LIT-65 | Verificación de identidad de usuarios | Juan Camilo Lopez |
+| Sprint 1 | LIT-66 | Privacidad de información entre usuarios | Nicolas Alejandro Diaz |
+| Sprint 1 | LIT-67 | Bloqueo y baneo de usuarios por fraude | Jenifer Daniela Urbano |
+| Sprint 2 | LIT-68 | Registro de fincas con geolocalización | Juan Camilo Lopez |
+| Sprint 2 | LIT-69 | Carga de certificados de la finca | Nicolas Alejandro Diaz |
+| Sprint 2 | LIT-70 | Estado de cumplimiento EUDR por finca | Jenifer Daniela Urbano |
+| Sprint 2 | LIT-71 | Perfil del vendedor | Juan Camilo Lopez |
+
+Cada historia tiene sus **criterios de aceptación** en el Issue correspondiente del repositorio.

@@ -10,6 +10,22 @@ Muestra el sistema como una caja única y los actores que interactúan con él. 
 
 ## Casos de uso
 
+### Actores del sistema
+
+| Actor | Tipo | Relación con el sistema |
+| --- | --- | --- |
+| Comprador UE | Externo | Busca lotes, negocia por chat, compra, verifica la muestra y aprueba el pago. |
+| Vendedor | Externo | Publica lotes y negocia; puede vender desde su propia empresa. |
+| Propietario de finca | Externo | Registra la finca y sube certificados; entrega muestras. |
+| Administrador del sistema | Interno | Gestiona usuarios, disputas, bloqueos y comisiones. |
+| Administrador técnico | Interno | Configuración técnica, auditoría y respaldos. |
+| Transportador / Logística | Externo | Actualiza el tracker del pedido. |
+| Laboratorio de café (universidad) | Externo | Define los parámetros de calidad. |
+| Pasarela / Fiducia (escrow) | Externo (simulado) | Custodia el dinero bloqueado; simulado en la primera entrega. |
+| DIAN / Autoridades aduaneras | Externo | Receptor de los documentos de exportación. |
+
+### Diagrama de casos de uso
+
 Diagrama UML de casos de uso con los 10 actores (comprador de la UE, vendedor, propietario de finca, transportador, administrador del sistema, administrador técnico, equipo QA y los externos laboratorio de café, pasarela/fiducia del escrow y DIAN) y los 24 casos de uso CU-01 a CU-24, agrupados por módulo M1 a M7 (épicas LIT-57 a LIT-63) según el catálogo del Entregable A. Las relaciones «include» van de CU-12 hacia CU-13 y CU-14, y de CU-17 hacia CU-18; CU-15 «extend» a CU-18 cuando el veredicto es RECHAZA. El editable está en draw.io (`diagramas/07-casos-de-uso.drawio`).
 
 ![Diagrama de casos de uso](diagramas/07-casos-de-uso.png)
