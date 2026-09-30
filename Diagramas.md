@@ -8,6 +8,12 @@ Muestra el sistema como una caja única y los actores que interactúan con él. 
 
 ![Vista de contexto](diagramas/01-contexto.png)
 
+## Casos de uso
+
+Diagrama UML de casos de uso con los 10 actores (comprador de la UE, vendedor, propietario de finca, transportador, administrador del sistema, administrador técnico, equipo QA y los externos laboratorio de café, pasarela/fiducia del escrow y DIAN) y los 24 casos de uso CU-01 a CU-24, agrupados por módulo M1 a M7 (épicas LIT-57 a LIT-63) según el catálogo del Entregable A. Las relaciones «include» van de CU-12 hacia CU-13 y CU-14, y de CU-17 hacia CU-18; CU-15 «extend» a CU-18 cuando el veredicto es RECHAZA. El editable está en draw.io (`diagramas/07-casos-de-uso.drawio`).
+
+![Diagrama de casos de uso](diagramas/07-casos-de-uso.png)
+
 ## Vista funcional (lollipop y sockets)
 
 Diagrama de componentes UML 2. Cada módulo de negocio (app de Django) provee una interfaz de API representada como lollipop: `Auth API`, `Fincas API`, `Marketplace API`, `Transacciones API`, `Calidad API`, `Logística API` y `Admin API`. La Web UI (React) consume esas APIs (sockets) y los módulos consumen las interfaces que necesitan entre sí. La persistencia se resuelve con la interfaz `PostgreSQL + PostGIS` y los archivos con `S3`.
